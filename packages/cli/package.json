@@ -1,0 +1,22 @@
+{
+  "name": "mobileui",
+  "version": "0.1.0",
+  "description": "MobileUI copy-paste component CLI generator",
+  "bin": {
+    "mobileui": "./bin/index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "keywords": [
+    "mobileui",
+    "cli",
+    "react-native",
+    "flutter",
+    "swiftui",
+    "kotlin-compose",
+    "uikit"
+  ],
+  "author": "",
+  "license": "MIT"
+}

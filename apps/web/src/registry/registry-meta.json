@@ -1,0 +1,1224 @@
+{
+  "$schema": "https://mobileui.dev/schema/registry-v1.json",
+  "registry_version": "0.1.0",
+  "frameworks_supported": [
+    "react-native",
+    "flutter",
+    "swiftui",
+    "kotlin-compose",
+    "java-android",
+    "uikit"
+  ],
+  "components": [
+    {
+      "name": "button",
+      "category": "core",
+      "description": "Primary action button",
+      "design_tokens": [
+        "color.primary",
+        "radius.md",
+        "spacing.md",
+        "typography.label"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "Button.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "primary",
+        "secondary",
+        "ghost",
+        "destructive"
+      ],
+      "a11y": {
+        "role": "button",
+        "min_touch_target": "44x44"
+      }
+    },
+    {
+      "name": "input",
+      "category": "core",
+      "description": "Single-line text input field",
+      "design_tokens": [
+        "color.border",
+        "color.surface",
+        "radius.sm",
+        "spacing.sm",
+        "typography.body"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "Input.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default",
+        "error",
+        "disabled",
+        "with-icon"
+      ],
+      "a11y": {
+        "role": "textbox",
+        "min_touch_target": "44x44"
+      }
+    },
+    {
+      "name": "card",
+      "category": "core",
+      "description": "Generic content container with elevation",
+      "design_tokens": [
+        "color.surface",
+        "radius.lg",
+        "elevation.sm",
+        "spacing.md"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "Card.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default",
+        "outlined",
+        "elevated"
+      ],
+      "a11y": {
+        "role": "group"
+      }
+    },
+    {
+      "name": "badge",
+      "category": "core",
+      "description": "Small status/count indicator",
+      "design_tokens": [
+        "color.primary",
+        "radius.full",
+        "spacing.xs",
+        "typography.caption"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "Badge.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default",
+        "success",
+        "warning",
+        "danger"
+      ],
+      "a11y": {
+        "role": "status"
+      }
+    },
+    {
+      "name": "avatar",
+      "category": "core",
+      "description": "Circular user image or initials placeholder",
+      "design_tokens": [
+        "radius.full",
+        "color.surface",
+        "typography.label"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "Avatar.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "image",
+        "initials",
+        "icon"
+      ],
+      "a11y": {
+        "role": "img"
+      }
+    },
+    {
+      "name": "switch",
+      "category": "core",
+      "description": "Boolean on/off toggle",
+      "design_tokens": [
+        "color.primary",
+        "color.border",
+        "radius.full",
+        "motion.fast"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "Switch.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default",
+        "disabled"
+      ],
+      "a11y": {
+        "role": "switch",
+        "min_touch_target": "44x44"
+      }
+    },
+    {
+      "name": "checkbox",
+      "category": "core",
+      "description": "Boolean selection control",
+      "design_tokens": [
+        "color.primary",
+        "color.border",
+        "radius.sm"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "Checkbox.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default",
+        "checked",
+        "indeterminate",
+        "disabled"
+      ],
+      "a11y": {
+        "role": "checkbox",
+        "min_touch_target": "44x44"
+      }
+    },
+    {
+      "name": "radio",
+      "category": "core",
+      "description": "Single-select control within a group",
+      "design_tokens": [
+        "color.primary",
+        "color.border",
+        "radius.full"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "Radio.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default",
+        "selected",
+        "disabled"
+      ],
+      "a11y": {
+        "role": "radio",
+        "min_touch_target": "44x44"
+      }
+    },
+    {
+      "name": "chip",
+      "category": "core",
+      "description": "Compact selectable/filter element",
+      "design_tokens": [
+        "color.surface",
+        "radius.full",
+        "spacing.xs",
+        "typography.caption"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "Chip.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default",
+        "selected",
+        "removable"
+      ],
+      "a11y": {
+        "role": "button",
+        "min_touch_target": "32x32"
+      }
+    },
+    {
+      "name": "divider",
+      "category": "core",
+      "description": "Horizontal or vertical separator line",
+      "design_tokens": [
+        "color.border",
+        "spacing.xs"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "Divider.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "horizontal",
+        "vertical"
+      ]
+    },
+    {
+      "name": "skeleton-loader",
+      "category": "core",
+      "description": "Placeholder loading shimmer for content",
+      "design_tokens": [
+        "color.surface",
+        "radius.sm",
+        "motion.slow"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "SkeletonLoader.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "text",
+        "circle",
+        "rect"
+      ]
+    },
+    {
+      "name": "toast-snackbar",
+      "category": "core",
+      "description": "Temporary bottom-of-screen status message",
+      "design_tokens": [
+        "color.surface",
+        "radius.md",
+        "spacing.md",
+        "elevation.md",
+        "motion.fast"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "ToastSnackbar.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default",
+        "success",
+        "error",
+        "with-action"
+      ],
+      "a11y": {
+        "role": "status"
+      }
+    },
+    {
+      "name": "modal",
+      "category": "composite",
+      "description": "Centered overlay dialog",
+      "design_tokens": [
+        "color.surface",
+        "radius.lg",
+        "elevation.lg",
+        "spacing.lg",
+        "motion.medium"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "Modal.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default",
+        "fullscreen",
+        "confirmation"
+      ],
+      "a11y": {
+        "role": "dialog"
+      }
+    },
+    {
+      "name": "bottom-sheet",
+      "category": "composite",
+      "description": "Draggable panel anchored to the bottom of the screen",
+      "design_tokens": [
+        "color.surface",
+        "radius.lg",
+        "elevation.lg",
+        "spacing.md",
+        "motion.medium"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "BottomSheet.tsx"
+          ],
+          "dependencies": [
+            "react-native-gesture-handler",
+            "react-native-reanimated"
+          ]
+        }
+      },
+      "variants": [
+        "fixed",
+        "draggable",
+        "modal"
+      ],
+      "a11y": {
+        "role": "dialog"
+      }
+    },
+    {
+      "name": "navigation",
+      "category": "composite",
+      "description": "Tab bar or drawer navigation shell",
+      "design_tokens": [
+        "color.surface",
+        "color.primary",
+        "spacing.sm",
+        "typography.caption"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "Navigation.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "tab-bar",
+        "drawer",
+        "bottom-nav"
+      ],
+      "a11y": {
+        "role": "navigation",
+        "min_touch_target": "44x44"
+      }
+    },
+    {
+      "name": "stepper",
+      "category": "composite",
+      "description": "Multi-step progress indicator",
+      "design_tokens": [
+        "color.primary",
+        "color.border",
+        "spacing.sm",
+        "typography.caption"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "Stepper.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "horizontal",
+        "vertical",
+        "numbered"
+      ],
+      "a11y": {
+        "role": "progressbar"
+      }
+    },
+    {
+      "name": "segmented-control",
+      "category": "composite",
+      "description": "Inline multi-option switcher",
+      "design_tokens": [
+        "color.primary",
+        "color.surface",
+        "radius.md",
+        "spacing.xs"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "SegmentedControl.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default",
+        "disabled"
+      ],
+      "a11y": {
+        "role": "tablist",
+        "min_touch_target": "44x44"
+      }
+    },
+    {
+      "name": "search-bar",
+      "category": "composite",
+      "description": "Text input specialized for search with icon/clear",
+      "design_tokens": [
+        "color.surface",
+        "color.border",
+        "radius.full",
+        "spacing.sm"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "SearchBar.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default",
+        "active",
+        "with-suggestions"
+      ],
+      "a11y": {
+        "role": "searchbox",
+        "min_touch_target": "44x44"
+      }
+    },
+    {
+      "name": "rating",
+      "category": "composite",
+      "description": "Star or icon-based rating selector",
+      "design_tokens": [
+        "color.primary",
+        "spacing.xs"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "Rating.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "display-only",
+        "interactive"
+      ],
+      "a11y": {
+        "role": "slider",
+        "min_touch_target": "44x44"
+      }
+    },
+    {
+      "name": "slider",
+      "category": "composite",
+      "description": "Draggable value-range control",
+      "design_tokens": [
+        "color.primary",
+        "color.border",
+        "radius.full",
+        "motion.fast"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "Slider.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default",
+        "range",
+        "disabled"
+      ],
+      "a11y": {
+        "role": "slider",
+        "min_touch_target": "44x44"
+      }
+    },
+    {
+      "name": "date-time-picker",
+      "category": "composite",
+      "description": "Date and/or time selection control",
+      "design_tokens": [
+        "color.surface",
+        "color.primary",
+        "radius.md",
+        "spacing.md",
+        "typography.body"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "DateTimePicker.tsx"
+          ],
+          "dependencies": [
+            "@react-native-community/datetimepicker"
+          ]
+        }
+      },
+      "variants": [
+        "date",
+        "time",
+        "date-time"
+      ],
+      "a11y": {
+        "role": "dialog",
+        "min_touch_target": "44x44"
+      }
+    },
+    {
+      "name": "profile-card",
+      "category": "domain",
+      "description": "User profile summary card with avatar, name, meta",
+      "design_tokens": [
+        "color.surface",
+        "radius.lg",
+        "spacing.md",
+        "typography.title"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "ProfileCard.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "compact",
+        "expanded"
+      ],
+      "a11y": {
+        "role": "group"
+      }
+    },
+    {
+      "name": "product-card",
+      "category": "domain",
+      "description": "E-commerce product preview card",
+      "design_tokens": [
+        "color.surface",
+        "radius.md",
+        "spacing.sm",
+        "typography.label",
+        "typography.caption"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "ProductCard.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "grid",
+        "list"
+      ],
+      "a11y": {
+        "role": "group"
+      }
+    },
+    {
+      "name": "chat-bubble",
+      "category": "domain",
+      "description": "Message bubble for chat interfaces",
+      "design_tokens": [
+        "color.primary",
+        "color.surface",
+        "radius.lg",
+        "spacing.sm",
+        "typography.body"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "ChatBubble.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "sent",
+        "received",
+        "with-timestamp"
+      ],
+      "a11y": {
+        "role": "text"
+      }
+    },
+    {
+      "name": "notification-item",
+      "category": "domain",
+      "description": "Single row in a notifications list",
+      "design_tokens": [
+        "color.surface",
+        "spacing.sm",
+        "typography.body",
+        "typography.caption"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "NotificationItem.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "unread",
+        "read"
+      ],
+      "a11y": {
+        "role": "listitem",
+        "min_touch_target": "44x44"
+      }
+    },
+    {
+      "name": "empty-state",
+      "category": "domain",
+      "description": "Placeholder shown when a list/screen has no content",
+      "design_tokens": [
+        "color.surface",
+        "spacing.lg",
+        "typography.title",
+        "typography.body"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "EmptyState.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default",
+        "with-action",
+        "error"
+      ],
+      "a11y": {
+        "role": "status"
+      }
+    },
+    {
+      "name": "login-screen",
+      "category": "screen",
+      "screen_type": "auth",
+      "description": "Full login screen with email/password and social auth entry points",
+      "design_tokens": [
+        "color.surface",
+        "color.primary",
+        "spacing.lg",
+        "typography.title",
+        "typography.body"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "LoginScreen.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "email-password",
+        "social-first"
+      ],
+      "composed_of": [
+        "button",
+        "input",
+        "divider"
+      ],
+      "a11y": {
+        "role": "form"
+      }
+    },
+    {
+      "name": "register-screen",
+      "category": "screen",
+      "screen_type": "auth",
+      "description": "Full account registration screen",
+      "design_tokens": [
+        "color.surface",
+        "color.primary",
+        "spacing.lg",
+        "typography.title",
+        "typography.body"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "RegisterScreen.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "single-step",
+        "multi-step"
+      ],
+      "composed_of": [
+        "button",
+        "input"
+      ],
+      "a11y": {
+        "role": "form"
+      }
+    },
+    {
+      "name": "otp-screen",
+      "category": "screen",
+      "screen_type": "auth",
+      "description": "One-time-passcode verification screen with segmented code input",
+      "design_tokens": [
+        "color.surface",
+        "color.primary",
+        "spacing.lg",
+        "typography.title"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "OtpScreen.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "4-digit",
+        "6-digit",
+        "with-resend-timer"
+      ],
+      "composed_of": [
+        "button"
+      ],
+      "a11y": {
+        "role": "form"
+      }
+    },
+    {
+      "name": "forgot-password-screen",
+      "category": "screen",
+      "screen_type": "auth",
+      "description": "Password reset request and confirmation flow",
+      "design_tokens": [
+        "color.surface",
+        "color.primary",
+        "spacing.lg",
+        "typography.title",
+        "typography.body"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "ForgotPasswordScreen.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "email-flow",
+        "phone-flow"
+      ],
+      "composed_of": [
+        "button",
+        "input"
+      ],
+      "a11y": {
+        "role": "form"
+      }
+    },
+    {
+      "name": "onboarding-screen",
+      "category": "screen",
+      "screen_type": "auth",
+      "description": "Swipeable multi-slide app introduction flow",
+      "design_tokens": [
+        "color.primary",
+        "spacing.lg",
+        "typography.title",
+        "typography.body",
+        "motion.medium"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "OnboardingScreen.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "3-slide",
+        "with-skip"
+      ],
+      "composed_of": [
+        "button"
+      ],
+      "a11y": {
+        "role": "region"
+      }
+    },
+    {
+      "name": "settings-screen",
+      "category": "screen",
+      "screen_type": "utility",
+      "description": "Account and app settings list screen",
+      "design_tokens": [
+        "color.surface",
+        "spacing.sm",
+        "typography.body",
+        "typography.caption"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "SettingsScreen.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "grouped-list",
+        "flat-list"
+      ],
+      "composed_of": [
+        "switch",
+        "divider",
+        "avatar"
+      ],
+      "a11y": {
+        "role": "list"
+      }
+    },
+    {
+      "name": "profile-screen",
+      "category": "screen",
+      "screen_type": "utility",
+      "description": "Full user profile view/edit screen",
+      "design_tokens": [
+        "color.surface",
+        "spacing.lg",
+        "typography.title",
+        "typography.body"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "ProfileScreen.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "view-mode",
+        "edit-mode"
+      ],
+      "composed_of": [
+        "avatar",
+        "input",
+        "button"
+      ],
+      "a11y": {
+        "role": "form"
+      }
+    },
+    {
+      "name": "search-results-screen",
+      "category": "screen",
+      "screen_type": "utility",
+      "description": "Search results list/grid screen",
+      "design_tokens": [
+        "color.surface",
+        "spacing.sm",
+        "typography.body"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "SearchResultsScreen.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "list",
+        "grid"
+      ],
+      "composed_of": [
+        "search-bar",
+        "empty-state"
+      ],
+      "a11y": {
+        "role": "list"
+      }
+    },
+    {
+      "name": "notifications-screen",
+      "category": "screen",
+      "screen_type": "utility",
+      "description": "Full notifications inbox screen",
+      "design_tokens": [
+        "color.surface",
+        "spacing.sm",
+        "typography.body"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "NotificationsScreen.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "grouped-by-date",
+        "flat"
+      ],
+      "composed_of": [
+        "notification-item",
+        "empty-state"
+      ],
+      "a11y": {
+        "role": "list"
+      }
+    },
+    {
+      "name": "dashboard-banking",
+      "category": "screen",
+      "screen_type": "dashboard",
+      "description": "Banking app home dashboard (balances, recent transactions)",
+      "design_tokens": [
+        "color.surface",
+        "color.primary",
+        "spacing.md",
+        "typography.title"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "DashboardBanking.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "single-account",
+        "multi-account"
+      ],
+      "composed_of": [
+        "card",
+        "chip",
+        "divider"
+      ],
+      "a11y": {
+        "role": "region"
+      }
+    },
+    {
+      "name": "dashboard-food-delivery",
+      "category": "screen",
+      "screen_type": "dashboard",
+      "description": "Food delivery home dashboard (categories, restaurant list)",
+      "design_tokens": [
+        "color.surface",
+        "color.primary",
+        "spacing.md",
+        "typography.title"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "DashboardFoodDelivery.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default"
+      ],
+      "composed_of": [
+        "product-card",
+        "search-bar",
+        "chip"
+      ],
+      "a11y": {
+        "role": "region"
+      }
+    },
+    {
+      "name": "dashboard-chat",
+      "category": "screen",
+      "screen_type": "dashboard",
+      "description": "Chat app conversations list dashboard",
+      "design_tokens": [
+        "color.surface",
+        "spacing.sm",
+        "typography.body"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "DashboardChat.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default"
+      ],
+      "composed_of": [
+        "chat-bubble",
+        "avatar",
+        "badge"
+      ],
+      "a11y": {
+        "role": "list"
+      }
+    },
+    {
+      "name": "dashboard-ecommerce",
+      "category": "screen",
+      "screen_type": "dashboard",
+      "description": "E-commerce home dashboard (banners, product grid)",
+      "design_tokens": [
+        "color.surface",
+        "color.primary",
+        "spacing.md",
+        "typography.title"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "DashboardEcommerce.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default"
+      ],
+      "composed_of": [
+        "product-card",
+        "chip",
+        "search-bar"
+      ],
+      "a11y": {
+        "role": "region"
+      }
+    },
+    {
+      "name": "dashboard-healthcare",
+      "category": "screen",
+      "screen_type": "dashboard",
+      "description": "Healthcare app home dashboard (appointments, vitals)",
+      "design_tokens": [
+        "color.surface",
+        "color.primary",
+        "spacing.md",
+        "typography.title"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "DashboardHealthcare.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default"
+      ],
+      "composed_of": [
+        "card",
+        "stepper",
+        "badge"
+      ],
+      "a11y": {
+        "role": "region"
+      }
+    },
+    {
+      "name": "dashboard-ride-sharing",
+      "category": "screen",
+      "screen_type": "dashboard",
+      "description": "Ride-sharing home dashboard (map entry, ride history)",
+      "design_tokens": [
+        "color.surface",
+        "color.primary",
+        "spacing.md",
+        "typography.title"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "DashboardRideSharing.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default"
+      ],
+      "composed_of": [
+        "card",
+        "button",
+        "avatar"
+      ],
+      "a11y": {
+        "role": "region"
+      }
+    },
+    {
+      "name": "breadcrumb",
+      "category": "composite",
+      "description": "Hierarchical path navigation with link trail and overflow menu",
+      "design_tokens": [
+        "color.text",
+        "color.textMuted",
+        "color.primary",
+        "spacing.xs",
+        "spacing.sm",
+        "radius.sm",
+        "radius.md",
+        "typography.caption"
+      ],
+      "frameworks": {
+        "react-native": {
+          "files": [
+            "Breadcrumb.tsx"
+          ],
+          "dependencies": []
+        }
+      },
+      "variants": [
+        "default",
+        "with-ellipsis-overflow"
+      ],
+      "a11y": {
+        "role": "navigation"
+      }
+    }
+  ]
+}
